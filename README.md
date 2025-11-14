@@ -1,0 +1,32 @@
+# Product Management App
+
+A simple web application to manage products. You can view, create, and edit products.
+
+## Getting Started
+
+These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
+
+### Prerequisites
+
+- Node.js and npm installed on your machine.
+
+### Installation
+
+1. Clone the repository.
+2. Open the terminal in the project directory.
+3. Run `npm install` to install the dependencies.
+4. Run `npm run dev` to start the development server.
+5. Open your browser and go to `http://localhost:5173` (or the address shown in the terminal).
+
+## How it works
+
+The application is built using React and uses the Fake Store API to fetch product data. It uses React Router for navigation and React Context for state management.
+
+## Technologies Used
+
+- React
+- React Router
+- React Context
+- Axios
+- Tailwind CSS
+- Vite
